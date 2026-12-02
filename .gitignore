@@ -42,6 +42,9 @@ out/
 ### VS Code ###
 .vscode/
 
+### AI Assistant (JetBrains Junie 등) ###
+.aiassistant/
+
 ### Logs ###
 *.log
 *.log.gz
